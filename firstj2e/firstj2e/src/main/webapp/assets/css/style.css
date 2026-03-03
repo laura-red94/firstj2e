@@ -1,0 +1,167 @@
+@charset "UTF-8";
+/*-------------header--------------*/
+header, footer{
+	height : 80px;
+	background-color : green;
+}
+header ul {
+	height : 80px;
+	display : flex;
+	justify-content :  space-around;
+	align-items: center;
+}
+header ul li {
+	list-style : none;
+	font-size : 1.2em;
+}
+header ul li a{
+	text-decoration : none;
+	color : gold;
+}
+header ul li a:hover{
+	color : black;
+}
+/*-------------footer--------------*/
+
+footer p{
+	font-size : 1.2em;
+	text-align : center;
+	color : gold;
+	padding-top : 30px;
+}
+/*-------------main--------------*/
+.baniere {
+	position : relative;
+	text-align : center;
+}
+.baniere img {
+	width:100%;
+	height : 80vh;
+}
+.baniere .superpose{
+	position : absolute;
+	top : 30%;
+	left : 50%;
+	transform : translateX(-50%);
+	animation : defilement 2s ease-in;
+}
+@keyframes defilement {
+	from{
+		left : -30%;
+	}
+	to{
+		left : 50%;
+	}
+}
+.btn{
+	background-color : green;
+	font-size : 1.2em;
+	padding : 15px;
+	border-radius : 50px;
+	color : gold;
+	text-decoration : none;
+}
+.btn:hover{
+	background-color : gold;
+	color : green;
+	border : 2px solid green;
+}
+h1{
+	font-size : 4em;
+	color : gold;
+	text-shadow : 1px 1px 2px black;
+	text-align : center;
+}
+h2{
+	font-size : 3em;
+	color : green;
+	text-shadow : 1px 1px 2px gold;
+	text-align : center;
+}
+h3{
+	font-size : 2em;
+	color : gold;
+	text-shadow : 1px 1px 2px green;
+	text-align : center;
+}
+.qsn{
+	display : flex;
+	justify-content : space-evenly;
+	align-items : center;
+	padding : 30px;
+}
+.qsn .gauche, .droite{
+	width :45%;
+	text-align : center;
+}
+.gauche img{
+	width:100%;
+	border-radius : 50px;
+}
+.droite p{
+	padding-bottom : 30px;
+}
+/*--------------------index services----------------*/
+.services, .contact{
+	display : flex;
+	justify-content : space-evenly;
+	align-items : center;
+	padding : 30px;
+}
+.service{
+	width : 28%;
+	padding : 30px 20px;
+	border : 2px solid green;
+	text-align : center;
+	border-top-left-radius : 30px;
+	border-bottom-right-radius : 30px;
+}
+.service img{
+	width: 100%;
+	height : 300px;
+	border-top-left-radius : 30px;
+	border-bottom-right-radius : 30px;
+}
+.service h3{
+	background-color : green;
+}
+/*--------------------contact----------------*/
+.contact .gauche, .droite{
+	width: 45%;
+}
+.gauche iframe{
+	width: 100%;
+	height : 500px;
+	border-top-left-radius : 30px;
+	border-bottom-right-radius : 30px;
+}
+.droite form{
+	background-color : green;
+	padding : 50px;
+	border-top-left-radius : 30px;
+	border-bottom-right-radius : 30px;
+}
+form input{
+	width : 100%;
+	height : 30px;
+}
+form textarea{
+	width : 100%;
+	height : 120px;
+}
+form label{
+	color : gold;
+}
+#sub{
+	padding-bottom : 30px;
+	width : 30%;
+
+}
+
+
+/**2eme option superposition
+main {
+	background-image : url(assets/images/img1.jpg);
+	background-size : cover;
+	background-position : center;
+}*/
